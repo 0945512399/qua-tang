@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bất ngờ chưa!</title>
+    <style>
+        body { margin: 0; background: #000; color: #fff; display: flex; align-items: center; justify-content: center; height: 100vh; overflow: hidden; font-family: Arial, sans-serif; }
+        .content { text-align: center; z-index: 10; }
+        h1 { font-size: 3rem; color: gold; text-shadow: 0 0 20px red; animation: scale 1s infinite alternate; }
+        @keyframes scale { from { transform: scale(1); } to { transform: scale(1.1); } }
+        canvas { position: absolute; top: 0; left: 0; }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>🎉 CHÚC MỪNG BẠN! 🎉</h1>
+        <p>Một món quà nhỏ tặng bạn!</p>
+    </div>
+    <canvas id="canvas"></canvas>
+    <script>
+        // Hiệu ứng đổi màu nền đơn giản
+        setInterval(() => {
+            document.body.style.backgroundColor = ['#000','#020205','#050005'][Math.floor(Math.random()*3)];
+        }, 500);
+    </script>
+</body>
+</html>
+
